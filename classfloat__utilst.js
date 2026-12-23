@@ -1,9 +1,9 @@
 var classfloat__utilst =
 [
-    [ "biased_floatt", "structfloat__utilst_1_1biased__floatt.html", null ],
     [ "rounding_mode_bitst", "structfloat__utilst_1_1rounding__mode__bitst.html", "structfloat__utilst_1_1rounding__mode__bitst" ],
-    [ "unbiased_floatt", "structfloat__utilst_1_1unbiased__floatt.html", null ],
     [ "unpacked_floatt", "structfloat__utilst_1_1unpacked__floatt.html", "structfloat__utilst_1_1unpacked__floatt" ],
+    [ "biased_floatt", "structfloat__utilst_1_1biased__floatt.html", null ],
+    [ "unbiased_floatt", "structfloat__utilst_1_1unbiased__floatt.html", null ],
     [ "relt", "classfloat__utilst.html#adf904c0115eb6af8aafb50c5ae901745", [
       [ "LT", "classfloat__utilst.html#adf904c0115eb6af8aafb50c5ae901745ac562607189d77eb9dfb707464c1e7b0b", null ],
       [ "LE", "classfloat__utilst.html#adf904c0115eb6af8aafb50c5ae901745acfe6055d2e0503be378bb63449ec7ba6", null ],
@@ -52,6 +52,7 @@ var classfloat__utilst =
     [ "round_exponent", "classfloat__utilst.html#a51364ee2894250912254216f11532674", null ],
     [ "round_fraction", "classfloat__utilst.html#a51981d4fa516020038f76063534d335d", null ],
     [ "round_to_integral", "classfloat__utilst.html#a347f7702e2939186ab978a62ea146562", null ],
+    [ "round_up", "classfloat__utilst.html#a1a86398c383720a91097d0b418580fac", null ],
     [ "rounder", "classfloat__utilst.html#a05246e488e5182a03979f07da6842d61", null ],
     [ "set_rounding_mode", "classfloat__utilst.html#a47f7fbeda67fd1b9a0b0b4005f06f748", null ],
     [ "sign_bit", "classfloat__utilst.html#ad9b2d7a96b937b8bf8e72d42345d9d68", null ],
